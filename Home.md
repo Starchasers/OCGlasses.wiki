@@ -1,1 +1,1 @@
-### The wiki is under this link: [OpenGlasses wiki](http://starchasers.pl/OpenGlasses/doku.php?id=start)
+### The wiki is under this link: [OpenGlasses wiki](http://minecraft.bymarcin.com/OpenGlasses/doku.php)
