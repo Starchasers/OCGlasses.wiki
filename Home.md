@@ -3,8 +3,7 @@ use the Navigation on the right to get started.
 
 the content of the wiki is available in game. you can access it through the OpenComputers handbook
 
-
-please report problems [here](https://github.com/ben-mkiv/OCGlasses/issues/new)
+please report problems [here](https://github.com/StarChasers/OCGlasses/issues/new)
 
 
 ## legacy OpenGlasses
