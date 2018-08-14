@@ -1,1 +1,17 @@
-### The wiki is under this link: [OpenGlasses wiki](http://minecraft.bymarcin.com/OpenGlasses/doku.php)
+# openGlasses 2 Wiki
+use the Navigation on the right to get started.
+
+the content of the wiki is available in game. you can access it through the OpenComputers handbook
+
+
+please report problems [here](https://github.com/ben-mkiv/OCGlasses/issues/new)
+
+
+## legacy OpenGlasses
+[Wiki](http://minecraft.bymarcin.com/OpenGlasses/doku.php)
+
+## about
+Minecraft Mod that adds programmable AR Glasses
+
+* OpenComputers Mod is required
+* Baubles Mod is optional
