@@ -5,6 +5,7 @@ the content of the wiki is available in game. you can access it through the Open
 
 please report problems [here](https://github.com/StarChasers/OCGlasses/issues/new)
 
+[CurseForge / Downloads](https://minecraft.curseforge.com/projects/openglasses2)
 
 ## legacy OpenGlasses
 [Wiki](http://minecraft.bymarcin.com/OpenGlasses/doku.php)
