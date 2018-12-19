@@ -14,6 +14,12 @@ Check your Minecraft control settings for the OpenGlasses Hotkey to interact wit
 # Upgrades
 AR Glasses can be Upgraded on an Anvil.
 
+## Nightvision
+  * Potion of Nightvision
+  * costs 20 Levels User XP
+  * increases glasses power usage by 1 FE/tick and drains additional 5FE/tick if nightvision is active
+  * toggle through the modes (OFF/ON/AUTO) with the configurable Hotkey, defaults to [N]
+
 # Sensors
 ## Tank Upgrade
 ### Weather
