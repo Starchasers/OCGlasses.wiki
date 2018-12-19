@@ -1,3 +1,10 @@
+# Alignment
+
+aligns the widget on the specific side at the current renderlocation
+![Alignment 3D Space](https://i.imgur.com/hcRNzPY.png)
+![Alignment 2D Space](https://i.imgur.com/Nx73G61.png)
+white dot/cube represents the render location
+
 ### setHorizontalAlign
 `widget.setHorizontalAlign("center")`
 
