@@ -17,6 +17,9 @@ adds a Text to the 3D World
 # Experimental TrueType support
 methods here may change, specially from which location and how fonts get loaded, currently fonts installed on your pc are used.
 
+Fontnames and be queried from the GlassesTerminal
+`require("component").glasses.getFonts()`
+
 ## setFont
 `=widget.setFont("fontname")`
 
