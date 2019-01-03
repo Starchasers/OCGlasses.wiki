@@ -10,12 +10,13 @@
 	glassesTerminal.removeAll(); 
 	customOBJ = glassesTerminal.addOBJModel3D(); 
 
-	customOBJ.loadOBJ(objData); 
+	customOBJ.loadOBJ(objData); // loads the data from the obj file to the widget
 
-	customOBJ.addTranslation(0, 2.5, 0); 
-	customOBJ.addColor(0, 1, 0, 0.8); 
+	customOBJ.addTranslation(0, 2.5, 0); // moves the object 2.5 blocks up
+	customOBJ.addColor(0, 1, 0, 0.8);    // sets the color to green with opacity of 0.8 
 
-	customOBJ.setEasing(customOBJ.addRotation(0, 0, 1, 0), "LINEAR", "INOUT", 3000, "deg", 0, 360, "repeat");
+        rotationModifier = customOBJ.addRotation(0, 0, 1, 0) // adds a rotation modifier for the y axis
+	customOBJ.setEasing(rotationModifier, "LINEAR", "INOUT", 3000, "deg", 0, 360, "repeat"); // animates the rotation modifier to rotate from 0-360°
 
 
 
