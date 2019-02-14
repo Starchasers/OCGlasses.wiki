@@ -1,25 +1,15 @@
 # Alignment
 
 aligns the widget on the specific side at the current renderlocation
+```lua
+widget.setHorizontalAlign(String:alignment)
+-- sets the horizontal alignment
+-- valid values: [left, center, right]
 
-
-### setHorizontalAlign
-`widget.setHorizontalAlign("center")`
-
-sets the horizontal alignment, valid arguments are:
-* left
-* center
-* right
-
-### setVerticalAlign
-`widget.setVerticalAlign("middle")`
-
-sets the vertical alignment, valid arguments are:
-* top
-* middle
-* bottom
-
-
+widget.setVerticalAlign(String:alignment)
+-- sets the vertical alignment
+-- valid values: [top, middle, bottom]
+```
 ### preview
 
 white dot/cube represents the render location
