@@ -3,57 +3,61 @@
 ### this widget requires [sneaking](Glasses#sneaking) + [swimming](Glasses#swimming) upgrades
 
 ## EntityTracker3D
-`widget = component.glasses.addEntityTracker3D();`
+```lua
+widget = component.glasses.addEntityTracker3D()
+-- adds a EntityTracker3D to the 3D World Space
+```
+```lua
+widget.loadOBJ(String:waveFrontObjectData)
+-- loads the model, which is displayed at entities, from the parsed object data
 
-adds a EntityTracker3D to the 3D World Space
+widget.setTrackingType(String:trackingtype, Integer:radius)
+-- trackingtype - [NONE, ALL, UNIQUE, ITEM, LIVING, PLAYER, NEUTRAL, HOSTILE]
+-- radius - area around the player to search for entities
 
+widget.setTrackingFilter(String:type, Integer:metaindex)
+-- type - item/creature name
+-- metaindex - metadata used for items/blocks
 
-## setTrackingType(trackingtype, radius)
-* (String) trackingtype - `NONE`, `ALL`, `UNIQUE`, `ITEM`, `LIVING`, `PLAYER`, `NEUTRAL`, `HOSTILE`
-* (int) radius - area around the player to search for entities
-
-`widget.setTrackingType('LIVING', 32)`
-
-searches for all livings in a radius of 32 blocks around the player
-
-## setTrackingFilter(type, metaindex)
-* (String) type - item/creature name
-* (int) metaindex - metaindex for Items
-
-`widget.setTrackingFilter("sheep")`
-
-sets a filter on the tracker
-
-## setTrackingEntity(uniqueid)
-* (String) uniqueid - entitys unique id
-
-sets the uuid for the unique filter, "none" or empty String disables the filter
+widget.setTrackingEntity(String:uniqueid)
+-- uniqueid - entitys unique id
+-- sets the uuid for the unique filter, "none" or empty String disables the filter
+```
 
 ### examples
+```lua
+-- this example is part of the openglasses demo lootdisk, which is available ingame
 
-`widget.setTrackingType("NEUTRAL", 32)` 
+-- load some mesh as marker
+fh = io.open("/usr/wavefrontObjects/cubeMatrix.obj", "r")
+wavefrontObj = fh:read("*a")
+fh:close()
 
-`widget.setTrackingFilter("sheep")
-
-searches for sheeps in a radius of 32 blocks
-
-`widget.setTrackingType("ITEM", 32)`
-
-`widget.setTrackingFilter("minecraft:cobblestone", 0)` 
-
-searches for cobblestone on the ground
-
-`widget.setTrackingType("ALL", 32)` 
-
-tracks everything in a radius of 32 blocks
+-- load glasses terminal and remove old widgets
+glassesTerminal = require("component").glasses
+glassesTerminal.removeAll()
 
 
+-- add a entity tracker which filters for living creatures
+entityTracker = glassesTerminal.addEntityTracker3D()
+entityTracker.loadOBJ(wavefrontObj)
+entityTracker.setTrackingType("living", 32)
+entityTracker.addTranslation(0, 0.5, 0)
+```
+```lua
+widget.setTrackingType("NEUTRAL", 32)
+-- tracks all neutral entities in a radius of 32 blocks (players and animals)
 
-## loadOBJ(data)
-* (String) wavefront object data
+widget.setTrackingFilter("sheep")
+-- searches for sheeps in a radius of 32 blocks
 
-loads the model, which is displayed at entities, from the parsed object data
+widget.setTrackingType("ITEM", 32)
+widget.setTrackingFilter("minecraft:cobblestone", 0)
+-- searches for cobblestone items on the ground
 
+widget.setTrackingType("ALL", 32)
+-- tracks everything in a radius of 32 blocks
+```
 
 ### methods
 * [default](Widget_Methods_default)
