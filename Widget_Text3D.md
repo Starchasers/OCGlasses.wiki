@@ -1,39 +1,46 @@
 ### 3D World Widget
 ## Text3D
-`widget = component.glasses.addText3D();`
+```lua
+widget = component.glasses.addText3D()
+-- adds a Text to the 3D World
+```
+```lua
+widget.setText("My Text")
+-- sets the text string
 
-adds a Text to the 3D World
-
-## setText
-`widget.setText("My Text")`
-
-
-## getText
-`=widget.getText()`
-
-(String) returns configured text
-
+widget.getText():String
+-- returns configured text
+```
 
 # Experimental TrueType support
 methods here may change, specially from which location and how fonts get loaded, currently fonts installed on your pc are used.
 
-Fontnames and be queried from the GlassesTerminal
-`require("component").glasses.getFonts()`
+```lua
+require("component").glasses.getFonts()
+-- shows a list of available fonts 
+-- this runs serverside so it may include fonts that arent available on your client!
 
-## setFont
-`=widget.setFont("fontname")`
+widget.setFont(String:fontName)
+-- sets a font (empty string resets the font to vanilla minecraft font)
 
-sets a font (empty string resets the font to vanilla minecraft font)
+widget.setAntialias(Boolean:enabled)
+-- enables/disables antialiasing for TrueType Fonts
+-- (doesnt affect vanilla font rendering)
 
-## setAntialias
-`=widget.setAntialias(true)`
+widget.setFontSize(Integer:fontSize)
+-- sets the TrueTypeFont size
+-- (doesnt affect vanilla font rendering)
+```
 
-true or false to enable/disable antialiasing for TrueType Fonts (doesnt affect vanilla font rendering)
-
-## setFontSize
-`=widget.setFontSize(24)`
-
-sets the TrueTypeFont size (doesnt affect vanilla font rendering)
+### Examples
+```lua
+-- add a truetype text
+glasses = require("component").glasses
+widget = component.glasses.addText3D()
+widget.setText("Hello World")
+widget.setFont("verdana")
+widget.setFontSize(24)
+```
 
 
 ### methods
