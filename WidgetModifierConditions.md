@@ -40,14 +40,18 @@ these conditions are only useful for the entity tracker
 
 ## setCondition
 ### Examples for Conditions:
+```lua
+modifierIndex = widget.addColor(1, 0, 0, 0)
+widget.setCondition(modifierIndex, "IS_SNEAKING", true)
+-- requires the user to sneak to activate 1st modifier
 
-`widget.setCondition(1, "IS_SNEAKING", true)` requires the user to sneak to activate 1st modifier
-
-`widget.setCondition(1, "IS_SNEAKING", false)` disables the sneaky condition
-
+widget.setCondition(modifierIndex, "IS_SNEAKING", false)
+-- disables the sneaky condition
+```
 
 conditions can be combined like in this example, which requires a lightlevel between 10-14 to activate the modifier
-
-`widget.setCondition(2, "IS_LIGHTLEVEL_MIN_10", true)`
-
-`widget.setCondition(2, "IS_LIGHTLEVEL_MAX_14", true)`
+```lua
+modifierIndex = widget.addColor(1, 0, 0, 0)
+widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MIN_10", true)
+widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MAX_14", true)
+```
