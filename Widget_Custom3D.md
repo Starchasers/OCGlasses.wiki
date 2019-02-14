@@ -2,7 +2,7 @@
 ## Custom3D
 ```lua
 widget = component.glasses.addCustom3D()
-adds a Custom Shape to the 3D World Space
+-- adds a Custom Shape to the 3D World Space
 ```
 
 ```lua
