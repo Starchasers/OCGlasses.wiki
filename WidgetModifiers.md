@@ -1,75 +1,60 @@
 # Widget Modifiers
 
 ## methods
-### addColor
-* (double) red
-* (double) green
-* (double) blue
-* (double) alpha
+```lua
+widget.addColor(Double: red, Double:green, Double:blue, Double:alpha):Integer:index
 
-returns (int) modifierIndex
-
-`widget.addColor(1, 0, 0, 0.5)`
-
-adds a red color with 50% opacity
-
+widget.addColor(1, 0, 0, 0.5)
+-- adds red color with 50% opacity
+```
 ### addRotation
-* (double) deg
-* (double) x
-* (double) y
-* (double) z
+```lua
+widget.addRotation(Double:degree, Double:x, Double:y, Double:z):Integer:index
 
-returns (int) modifierIndex
-
-`widget.addRotation(90, 0, 1, 0)`
-
-rotates the widget by 90° on the Y-Axis
-
+widget.addRotation(90, 0, 1, 0)
+-- rotates the widget by 90° on the Y-Axis
+```
 ### addScale
-* (double) x
-* (double) y
-* (double) z
+```lua
+widget.addScale(Double:scaleX, Double:scaleY, Double:scaleZ):Integer:index
 
-returns (int) modifierIndex
-
-`widget.addScale(2, 2, 2)`
-
-scales widget by 2 on all axis
-
+widget.addScale(2, 2, 2)
+-- scales widget by factor 2 on all axis
+```
 ### addTranslation
-* (double) x
-* (double) y
-* (double) z
+```lua
+widget.addTranslation(Double:x, Double:y, Double:z):Integer:index
 
-returns (int) modifierIndex
-
-`widget.addTranslation(0, 1, 0)`
-
-moves widget on y axis by 1
-
-
+widget.addTranslation(0, 1, 0)
+-- moves widget on y axis by 1
+```
 ### addAutoTranslation
-* (double) x - 0.00 - 100.00%
-* (double) y - 0.00 - 100.00%
+```lua
+widget.addAutoTranslation(Double:percentX, Double:percentY):Integer:index
+-- allows alignment for overlay widgets in percent
 
-returns (int) modifierIndex
-
-allows alignment for overlay widgets in percent
-
-`widget.addAutoTranslation(50, 50)`
-
-moves widget to the center of the screen
-
-
-
+widget.addAutoTranslation(50, 50)
+-- moves widget to the center of the screen
+```
 ### updateModifier
-* (int) modifier index
-* (double) values
+```lua
+widget.updateModifier(index, 0, 1, 0)
+-- updates red/green/blue or x/y/z
 
-`widget.updateModifier(index, 0, 1, 0)` // updates red/green/blue or x/y/z
-
-`widget.updateModifier(index, 1, 0, 1, 0)` // updates red/green/blue/alpha or deg/x/y/z
-
+widget.updateModifier(index, 1, 0, 1, 0)
+-- updates red/green/blue/alpha or deg/x/y/z
+```
+```lua
+-- create a cube
+widget = require("component").glasses.addCube3D()
+-- add black color to the cube
+myColorModifier = widget.addColor(0, 0, 0, 0)
+-- set the color modifier from before to green
+widget.updateModifier(myColorModifier, 0, 1, 0)
+os.sleep(5)
+-- set the color modifier from before to red
+widget.updateModifier(myColorModifier, 1, 0, 0)
+```
 
 # Animation
 Widgets can be animated by binding an easing function to a modifier. So you can animate color / scale changes, movement and rotation with a simple syntax
