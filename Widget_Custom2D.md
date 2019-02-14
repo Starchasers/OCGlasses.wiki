@@ -1,38 +1,30 @@
 ### 2D Overlay Widget
 ## Custom2D
-`widget = component.glasses.addCustom2D();`
+```lua
+widget = component.glasses.addCustom2D();
+-- adds a Custom Shape to the 2D Overlay
+```
+```lua
+widget.addVertex(x, y, z):Integer:index
+-- adds a vertex
 
-adds a Custom Shape to the 2D Overlay
+widget.setVertex(index, x, y, z)
+-- updates a vertex
 
-## addVertex
-`widget.addVertex(x, y, z)`
-adds a vertex
+widget.removeVertex(index)
+-- removes a vertex
 
-## setVertex
-`widget.setVertex(index, x, y, z)`
-updates a vertex
+widget.getVertexCount():Integer
+-- return Vertex Count
 
-## removeVertex
-`widget.removeVertex(index)`
-removes a vertex
+widget.setGLMODE("TRIANGLES")
+-- sets the opengl mode which is used to draw
+-- valid modes [TRIANGLES, TRIANGLE_STRIP]
 
-## getVertexCount
-`=widget.getVertexCount()`
-
-(Integer) return Vertex Count
-
-## setGLMODE
-`widget.setGLMODE("TRIANGLES")`
-* (String) mode
-  * TRIANGLES
-  * TRIANGLE_STRIP
-
-## setShading
-`widget.setShading("SMOOTH")`
-* (String) mode
-  * FLAT
-  * SMOOTH
-
+widget.setShading("SMOOTH")
+-- sets the shading mode thats used for the widget
+-- valid modes: [FLAT, SMOOTH]
+```
 
 ### methods
 * [default](Widget_Methods_default)
