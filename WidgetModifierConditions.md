@@ -11,10 +11,10 @@ widget.setCondition(modifierIndex, "IS_SNEAKING", false)
 ```
 conditions can be combined like in this example
 ```lua
+-- require lightlevel between 10-14 to activate the modifier
 modifierIndex = widget.addColor(1, 0, 0, 0)
 widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MIN_10", true)
 widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MAX_14", true)
--- require lightlevel between 10-14 to activate the modifier
 ```
 
 ## Conditions
