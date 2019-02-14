@@ -24,7 +24,7 @@ widget.setTrackingEntity(String:uniqueid)
 -- sets the uuid for the unique filter, "none" or empty String disables the filter
 ```
 
-### examples
+### demo
 ```lua
 -- this example is part of the openglasses demo lootdisk, which is available ingame
 
@@ -44,17 +44,22 @@ entityTracker.loadOBJ(wavefrontObj)
 entityTracker.setTrackingType("living", 32)
 entityTracker.addTranslation(0, 0.5, 0)
 ```
+
+### examples
 ```lua
 widget.setTrackingType("NEUTRAL", 32)
 -- tracks all neutral entities in a radius of 32 blocks (players and animals)
-
+```
+```lua
 widget.setTrackingFilter("sheep")
 -- searches for sheeps in a radius of 32 blocks
-
+```
+```lua
 widget.setTrackingType("ITEM", 32)
 widget.setTrackingFilter("minecraft:cobblestone", 0)
 -- searches for cobblestone items on the ground
-
+```
+```lua
 widget.setTrackingType("ALL", 32)
 -- tracks everything in a radius of 32 blocks
 ```
