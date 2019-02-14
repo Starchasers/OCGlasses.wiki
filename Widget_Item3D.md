@@ -1,18 +1,23 @@
 ### 3D World Widget
 ## Item3D
-`widget = component.glasses.addItem3D();`
+```lua
+widget = component.glasses.addItem3D()
+-- adds a Item Icon to the 3D World
+```
+```lua
+setItem(String:name, Integer:meta):boolean
+-- sets the widget item by its name and metaindex
+-- returns false if the item couldn't be found/set, otherwise it's true
+```
 
-adds a Item to the 3D World Space
+### Examples
+```lua
+-- add widget which shows an Andesite block
+glasses = require("component").glasses
+widget = glasses.addItem3D()
+widget.setItem("minecraft:stone", 6)
+```
 
-## setItem
-* (String) material name
-* (Integer) material metaindex
-
-returns false if the item couldn't be found/set, otherwise it's true
-
-`widget.setItem("minecraft:stone", 6)` 
-
-sets item icon to Andesite Block
 
 
 ### methods
