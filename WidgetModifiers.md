@@ -74,13 +74,10 @@ widget.setEasing(rotModifier, "LINEAR", "IN", 3000, "deg", 0, 360, "repeat")
 widget.removeEasing(Integer:modifierIndex, String:variableName)
 -- removes easing from list "x" of modifier 4
 ```
-
 ## easing function names [previews](http://easings.net/)
-`BACK`, `BOUNCE`, `CIRC`, `CUBIC`, `ELASTIC`, `EXPO`, `LINEAR`, `QUAD`, `QUART`, `QUINT`, `SINE`
-
+* `BACK`, `BOUNCE`, `CIRC`, `CUBIC`, `ELASTIC`, `EXPO`, `LINEAR`, `QUAD`, `QUART`, `QUINT`, `SINE`
 ## easing types
-`IN`, `OUT`, `INOUT`
-
+* `IN`, `OUT`, `INOUT`
 ## loop/repeat modes
 * `DEFAULT` only run once 
 * `LOOP` loop/playback the easing back and forth
