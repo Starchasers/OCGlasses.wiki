@@ -43,10 +43,10 @@ these conditions are only useful for the entity tracker
 ```lua
 modifierIndex = widget.addColor(1, 0, 0, 0)
 widget.setCondition(modifierIndex, "IS_SNEAKING", true)
--- requires the user to sneak to activate 1st modifier
+-- requires the user to sneak to activate the modifier
 
 widget.setCondition(modifierIndex, "IS_SNEAKING", false)
--- disables the sneaky condition
+-- disables the sneak condition
 ```
 
 conditions can be combined like in this example, which requires a lightlevel between 10-14 to activate the modifier
