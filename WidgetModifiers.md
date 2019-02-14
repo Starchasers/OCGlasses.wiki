@@ -59,50 +59,27 @@ widget.updateModifier(myColorModifier, 1, 0, 0)
 # Animation
 Widgets can be animated by binding an easing function to a modifier. So you can animate color / scale changes, movement and rotation with a simple syntax
 
-## methods
-
 ### setEasing
-* (int) modifierIndex
-* (String) easing functionname
-* (String) easing type
-* (double) duration in milliseconds
-* (String) variable name
-* (double) min value
-* (double) max value
-* (String) loop/repeating mode
-
-`widget.setEasing(widget.addRotation(0, 0, 1, 0), "LINEAR", "IN", 3000, "deg", 0, 360, "repeat")`
-
-this example makes our widget rotate around the y-axis, one rotation takes 3seconds
-
-
+```lua
+widget.setEasing(Integer:modifierIndex, String:easingFunction, String:easingType, Double:duration, String:variableName, Double:minValue, Double:maxValue, String:mode)
+```
+```lua
+rotModifier = widget.addRotation(0, 0, 1, 0)
+widget.setEasing(rotModifier, "LINEAR", "IN", 3000, "deg", 0, 360, "repeat")
+-- rotate widget around the y-axis, one rotation takes 3seconds
+```
 
 ### removeEasing
-* (int) modifier Index
-* (String) variable name
+```lua
+widget.removeEasing(Integer:modifierIndex, String:variableName)
+-- removes easing from list "x" of modifier 4
+```
 
-`widget.removeEasing(4, "x")`
-
-removes easing from list "x" of modifier 4
-
-
-## easing functions [previews](http://easings.net/)
-* BACK
-* BOUNCE
-* CIRC
-* CUBIC
-* ELASTIC
-* EXPO
-* LINEAR
-* QUAD
-* QUART
-* QUINT
-* SINE
+## easing function names [previews](http://easings.net/)
+`BACK`, `BOUNCE`, `CIRC`, `CUBIC`, `ELASTIC`, `EXPO`, `LINEAR`, `QUAD`, `QUART`, `QUINT`, `SINE`
 
 ## easing types
-* IN
-* OUT
-* INOUT
+`IN`, `OUT`, `INOUT`
 
 ## loop/repeat modes
 * `DEFAULT` only run once 
