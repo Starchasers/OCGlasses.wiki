@@ -2,12 +2,13 @@
 
 ### Examples
 ```lua
+-- add some color modifier to a widget
 modifierIndex = widget.addColor(1, 0, 0, 0)
-widget.setCondition(modifierIndex, "IS_SNEAKING", true)
 -- requires the user to sneak to activate the modifier
+widget.setCondition(modifierIndex, "IS_SNEAKING", true)
 
+-- disable the sneak condition
 widget.setCondition(modifierIndex, "IS_SNEAKING", false)
--- disables the sneak condition
 ```
 conditions can be combined like in this example
 ```lua
