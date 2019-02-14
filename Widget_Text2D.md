@@ -20,14 +20,14 @@ require("component").glasses.getFonts()
 -- shows a list of available fonts 
 -- this runs serverside so it may include fonts that arent available on your client!
 
-widget.setFont("fontname")
+widget.setFont(String:fontName)
 -- sets a font (empty string resets the font to vanilla minecraft font)
 
 widget.setAntialias(Boolean:enabled)
 -- enables/disables antialiasing for TrueType Fonts
 -- (doesnt affect vanilla font rendering)
 
-widget.setFontSize(24)
+widget.setFontSize(Integer:fontSize)
 -- sets the TrueTypeFont size
 -- (doesnt affect vanilla font rendering)
 ```
