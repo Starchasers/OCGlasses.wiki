@@ -1,19 +1,22 @@
 ### 2D Overlay Widget
 ## Item2D
-`widget = component.glasses.addItem2D();`
+```lua
+widget = component.glasses.addItem2D();
+-- adds a Item Icon to the 2D Overlay
+```
+```lua
+setItem(String:name, Integer:meta)
+-- sets the widget item by its name and metaindex
+-- returns false if the item couldn't be found/set, otherwise it's true
+```
 
-adds a Item Icon to the 2D Overlay
-
-## setItem
-* (String) material name
-* (Integer) material metaindex
-
-returns false if the item couldn't be found/set, otherwise it's true
-
-`widget.setItem("minecraft:stone", 6)` 
-
-sets item icon to Andesite Block
-
+### Examples
+```lua
+-- add widget which shows an Andesite block
+glasses = require("component").glasses
+widget = glasses.addItem2D()
+widget.setItem("minecraft:stone", 6)
+```
 
 ### methods
 * [default](Widget_Methods_default)
