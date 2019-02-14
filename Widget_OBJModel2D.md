@@ -1,16 +1,27 @@
 ### 2D Overlay Widget
 ## OBJModel2D
-`widget = component.glasses.addOBJModel2D();`
+```lua
+widget = component.glasses.addOBJModel2D()
+-- adds a Wavefront Object Model to the 2D Overlay
+```
+```lua
+widget.loadObj(String:waveFrontObjectData)
+-- loads the model from the parsed object data
+```
 
-adds a Wavefront Object Model to the 2D Overlay
+### Examples
+```lua
+-- load an object file to a local variable (objData)
+local fh = io.open("/home/someWaveFrontObjectFile.obj", "r")
+local objData = fh:read("*a")
+fh:close()
 
-## loadOBJ(data)
-* (String) wavefront object data
+glasses = require("component").glasses
+widget = glasses.addOBJModel2D()
 
-`widget.loadObj(objData)`
-
-loads the model from the parsed object data
-
+-- loads the data from the obj file to the widget
+widget.loadOBJ(objData)
+```
 
 
 ### methods
