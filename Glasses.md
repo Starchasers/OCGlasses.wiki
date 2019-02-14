@@ -10,6 +10,7 @@ link the glasses by rightclicking a Glasses Terminal with them.
 The glasses can be worn as baubles cosmetic or in the armor helmet slot.
 
 Check your Minecraft control settings for the OpenGlasses Hotkey to interact with the Overlay.
+(Note: you should rebind the Overlay Hotkey or Optifine Zoom Hotkey if you use Optifine)
 
 # Upgrades
 AR Glasses can be Upgraded on an Anvil.
