@@ -9,6 +9,13 @@ widget.setCondition(modifierIndex, "IS_SNEAKING", true)
 widget.setCondition(modifierIndex, "IS_SNEAKING", false)
 -- disables the sneak condition
 ```
+conditions can be combined like in this example
+```lua
+modifierIndex = widget.addColor(1, 0, 0, 0)
+widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MIN_10", true)
+widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MAX_14", true)
+-- require lightlevel between 10-14 to activate the modifier
+```
 
 ## Conditions
 ### Light
@@ -47,13 +54,3 @@ these conditions are only useful for the entity tracker
 * `IS_NEUTRAL`
 * `IS_HOSTILE`
 * `IS_ITEM`
-
-
-
-conditions can be combined like in this example
-```lua
-modifierIndex = widget.addColor(1, 0, 0, 0)
-widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MIN_10", true)
-widget.setCondition(modifierIndex, "IS_LIGHTLEVEL_MAX_14", true)
--- require lightlevel between 10-14 to activate the modifier
-```
