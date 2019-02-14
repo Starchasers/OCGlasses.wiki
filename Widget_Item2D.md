@@ -1,11 +1,11 @@
 ### 2D Overlay Widget
 ## Item2D
 ```lua
-widget = component.glasses.addItem2D();
+widget = component.glasses.addItem2D()
 -- adds a Item Icon to the 2D Overlay
 ```
 ```lua
-setItem(String:name, Integer:meta)
+setItem(String:name, Integer:meta):boolean
 -- sets the widget item by its name and metaindex
 -- returns false if the item couldn't be found/set, otherwise it's true
 ```
