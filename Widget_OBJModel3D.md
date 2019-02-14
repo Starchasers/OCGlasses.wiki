@@ -1,14 +1,29 @@
 ## 3D World Widget
 ![](https://i.imgur.com/vBA4df0.png)
 ## OBJModel3D
-`widget = component.glasses.addOBJModel3D();`
+```lua
+widget = component.glasses.addOBJModel3D()
+-- adds a Wavefront Object Model to the 3D World
+```
+```lua
+widget.loadObj(String:waveFrontObjectData)
+-- loads the model from the parsed object data
+```
 
-adds a Wavefront Object Model to the 3D World Space
+### Examples
+```lua
+-- load an object file to a local variable (objData)
+local fh = io.open("/home/someWaveFrontObjectFile.obj", "r")
+local objData = fh:read("*a")
+fh:close()
 
-## loadOBJ(data)
-* (String) wavefront object data
+glasses = require("component").glasses
+widget = glasses.addOBJModel3D()
 
-loads the model from the parsed object data
+-- loads the data from the obj file to the widget
+widget.loadOBJ(objData)
+```
+
 
 
 ### methods
