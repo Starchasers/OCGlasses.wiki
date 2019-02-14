@@ -32,6 +32,16 @@ widget.setFontSize(Integer:fontSize)
 -- (doesnt affect vanilla font rendering)
 ```
 
+### Examples
+```lua
+-- add a truetype text
+glasses = require("component").glasses
+widget = component.glasses.addText2D()
+widget.setText("Hello World")
+widget.setFont("verdana")
+widget.setFontSize(24)
+```
+
 ### methods
 * [default](Widget_Methods_default)
   * [getID](Widget_Methods_default#getID)
