@@ -1,37 +1,27 @@
 # terminal commands
+```lua
+newUniqueKey()
+-- generates a new unique terminal key
+-- all linked glasses have to be repaired after that
 
-### newUniqueKey()
-generates a new unique terminal key. all linked glasses have to be repaired after that.
+removeAll()
+-- removes all widgets
 
-### removeAll()
-removes all widgets
+removeWidget(Integer:widgetId)
+-- removes a specific widget
 
-### removeWidget(id)
-(int) widget id
+getWidgetCount()
+-- gets the current widget count
 
-`glassesTerminal.removeWidget(42);`
+requestResolutionEvents(String:userName)
+-- requests the screen resolution event from the specified user
+-- userName can be empty to request the event from all active glasses
 
-removes the widget with the specified id 42
+getConnectedPlayers()
+-- gets a list of all connected players, their UUID, screen resolution and GUI size
+-- `PLAYER_NAME`, `PLAYER_UUID`, `SCREEN_WIDTH`, `SCREEN_HEIGHT`, `GUI_SCALE_FACTOR`
 
-### getWidgetCount()
-gets the current widget count
-
-### requestResolutionEvents("user")
-`glassesTerminal.requestResolutionEvents("ben_mkiv");`
-  * (string) playername or empty for all connected glasses
-
-requests the screen resolution event from the specified user.
-
-### getConnectedPlayers()
-`PLAYER_NAME`, `PLAYER_UUID`, `SCREEN_WIDTH`, `SCREEN_HEIGHT`, `GUI_SCALE_FACTOR`
-
-gets a list of all connected players and their UUID, Screen Resolution and GUI Size
-
-### setRenderResolution(String "user", int width, int height) -- set custom overlay render resolution
-`glassesTerminal.setRenderResolution("ben_mkiv", 1280, 720);`
-  * (string) playername or empty for all connected glasses
-  * (int) width
-  * (int) height
-
-sets a custom overlay render resolution for player "ben_mkiv"
-
+setRenderResolution(String:userName, Integer:width, Integer:height) 
+-- set custom overlay render resolution
+-- username can be empty to set the resolution for all active glasses
+```
