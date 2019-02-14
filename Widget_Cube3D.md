@@ -1,8 +1,9 @@
 ### 3D World Widget
 ## Cube3D
-`widget = component.glasses.addCube3D();`
-
-adds a Cube to the 3D World
+```lua
+widget = component.glasses.addCube3D()
+-- adds a Cube to the 3D World
+```
 
 ### methods
 * [default](Widget_Methods_default)
