@@ -1,5 +1,16 @@
 # Widget Modifier Conditions
 
+### Examples
+```lua
+modifierIndex = widget.addColor(1, 0, 0, 0)
+widget.setCondition(modifierIndex, "IS_SNEAKING", true)
+-- requires the user to sneak to activate the modifier
+
+widget.setCondition(modifierIndex, "IS_SNEAKING", false)
+-- disables the sneak condition
+```
+
+## Conditions
 ### Light
 * `IS_LIGHTLEVEL_MIN_[0-15]`
 * `IS_LIGHTLEVEL_MAX_[0-15]`
@@ -38,16 +49,6 @@ these conditions are only useful for the entity tracker
 * `IS_ITEM`
 
 
-## setCondition
-### Examples for Conditions:
-```lua
-modifierIndex = widget.addColor(1, 0, 0, 0)
-widget.setCondition(modifierIndex, "IS_SNEAKING", true)
--- requires the user to sneak to activate the modifier
-
-widget.setCondition(modifierIndex, "IS_SNEAKING", false)
--- disables the sneak condition
-```
 
 conditions can be combined like in this example
 ```lua
