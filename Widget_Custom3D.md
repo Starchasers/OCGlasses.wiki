@@ -1,37 +1,32 @@
 ### 3D World Widget
 ## Custom3D
-`widget = component.glasses.addCustom3D();`
-
+```lua
+widget = component.glasses.addCustom3D()
 adds a Custom Shape to the 3D World Space
+```
 
-## addVertex
-`widget.addVertex(x, y, z)`
-adds a vertex
+```lua
+widget.addVertex(x, y, z):Integer:index
+-- adds a vertex
 
-## setVertex
-`widget.setVertex(index, x, y, z)`
-updates a vertex
+widget.setVertex(index, x, y, z)
+-- updates a vertex
 
-## removeVertex
-`widget.removeVertex(index)`
-removes a vertex
+widget.removeVertex(index)
+-- removes a vertex
 
-## getVertexCount
-`=widget.getVertexCount()`
+widget.getVertexCount():Integer
+-- return Vertex Count
 
-(Integer) return Vertex Count
+widget.setGLMODE("TRIANGLES")
+-- sets the opengl mode which is used to draw
+-- valid modes [TRIANGLES, TRIANGLE_STRIP]
 
-## setGLMODE
-`widget.setGLMODE("TRIANGLES")`
-* (String) mode
-  * TRIANGLES
-  * TRIANGLE_STRIP
+widget.setShading("SMOOTH")
+-- sets the shading mode thats used for the widget
+-- valid modes: [FLAT, SMOOTH]
+```
 
-## setShading
-`widget.setShading("SMOOTH")`
-* (String) mode
-  * FLAT
-  * SMOOTH
 
 
 ### methods
