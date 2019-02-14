@@ -1,11 +1,8 @@
 ### getID
+```lua
+widget.getID():Integer:widgetId
+-- returns the id of a widget
 
-`=widget.getID()`
-
-(integer) returns the widget id
-
-### removeWidget
-
-`widget.removeWidget()`
-
-deletes the widget
+widget.removeWidget()
+-- deletes the widget
+```
