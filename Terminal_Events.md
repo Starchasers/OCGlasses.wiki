@@ -13,24 +13,24 @@ fires when user puts its glasses on/off
 * INTERACT_WORLD_RIGHT
 * INTERACT_WORLD_LEFT
 
-`EVENT`, `ID`, `USER`, `PLAYER_POSITION_X`, `PLAYER_POSITION_Y`, `PLAYER_POSITION_Z`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_ROTATION`
+`EVENT`, `ID`, `USER`, `PLAYER_POSITION_X`, `PLAYER_POSITION_Y`, `PLAYER_POSITION_Z`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_EYE_HEIGHT`
 
-fires when user interacts in the world
+fires when user interacts in the world, PLAYER_LOOKAT and PLAYER_EYE_HEIGHT are 0 if [Geolyzer Upgrade](Glasses#geolyzer) isn't installed
 
 * INTERACT_WORLD__BLOCK_RIGHT
 * INTERACT_WORLD_BLOCK_LEFT
 
-`EVENT`, `ID`, `USER`, `PLAYER_POSITION_X`, `PLAYER_POSITION_Y`, `PLAYER_POSITION_Z`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_ROTATION`, `BLOCK_POSITION_X`, `BLOCK_POSITION_Y`, `BLOCK_POSITION_Z`, `BLOCK_SIDE`
+`EVENT`, `ID`, `USER`, `PLAYER_POSITION_X`, `PLAYER_POSITION_Y`, `PLAYER_POSITION_Z`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_EYE_HEIGHT`, `BLOCK_POSITION_X`, `BLOCK_POSITION_Y`, `BLOCK_POSITION_Z`, `BLOCK_SIDE`
 
-fires when user interacts with a block in the world, requires [Geolyzer Upgrade](Glasses#geolyzer)
+fires when user interacts with a block in the world, requires [Geolyzer Upgrade](Glasses#geolyzer), PLAYER_LOOKAT and PLAYER_EYE_HEIGHT are 0 if [Geolyzer Upgrade](Glasses#geolyzer) isn't installed
 
 
 
 * INTERACT_OVERLAY
+`EVENT`, `ID`, `USER`, `X`, `Y`, `BUTTON`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_EYE_HEIGHT`
 
-`EVENT`, `ID`, `USER`, `X`, `Y`, `BUTTON`
+fires when user interacts with overlay, PLAYER_LOOKAT and PLAYER_EYE_HEIGHT are 0 if [Geolyzer Upgrade](Glasses#geolyzer) isn't installed
 
-fires when user interacts with overlay
 
 * GLASSES_SCREEN_SIZE
 
