@@ -2,7 +2,7 @@ internal version of the glasses Terminal, works exactly the same but world rende
 
 use `component.glasses.startLinking()` to pair with glasses
 
-# recipe
+# crafting recipe
 ![](https://i.imgur.com/Sws9ozD.png)
 * 1x OpenComputers Memory Tier 3
 * 1x OpenComputers Geolyzer
