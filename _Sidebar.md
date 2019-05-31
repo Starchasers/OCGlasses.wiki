@@ -7,6 +7,8 @@
 * [Commands](Terminal_Commands)
 * [Events](Terminal_Events)
 
+## [Terminal Card](Terminal_Card)
+
 ## [Widgets](Widgets)
 ### [2D Overlay](Widgets#2d-overlay)
 * [Box2D](Widget_Box2D)
