@@ -27,6 +27,7 @@ fires when user interacts with a block in the world, requires [Geolyzer Upgrade]
 
 
 * INTERACT_OVERLAY
+
 `EVENT`, `ID`, `USER`, `X`, `Y`, `BUTTON`, `PLAYER_LOOKAT_X`, `PLAYER_LOOKAT_Y`, `PLAYER_LOOKAT_Z`, `PLAYER_EYE_HEIGHT`
 
 fires when user interacts with overlay, PLAYER_LOOKAT and PLAYER_EYE_HEIGHT are 0 if [Geolyzer Upgrade](Glasses#geolyzer) isn't installed
