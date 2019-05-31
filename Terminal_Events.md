@@ -1,6 +1,6 @@
 # Events
 
-![](https://i.imgur.com/MUEE9RC.png)
+![](https://i.imgur.com/kiaKyqF.png)
 
 ## Glasses Events
 * EQUIPED_GLASSES
