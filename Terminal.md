@@ -7,7 +7,8 @@ position of 3D world space widgets is relative to the terminal block or, if used
 rightclick with AR Glasses for pairing or use `component.glasses.startLinking()`
 
 ## crafting receipe
-![crafting receipe](https://i.imgur.com/midEObF.jpg)
-* 1x OpenComputer Memory Tier 3
-* 1x OpenComputer Geolyzer
-* 1x OpenComputer Central Processing Unit (CPU) Tier 3
+![crafting receipe](https://i.imgur.com/JsSnlsZ.png)
+* 4x Iron Ingot
+* 3x Gold Nugget
+* 1x Glasses Terminal Card
+* 1x OpenComputers Cable
