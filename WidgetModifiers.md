@@ -72,6 +72,9 @@ widget.setEasing(rotModifier, "LINEAR", "IN", 3000, "deg", 0, 360, "repeat")
 ### removeEasing
 ```lua
 widget.removeEasing(Integer:modifierIndex, String:variableName)
+-- removes easing from a modifier
+```lua
+widget.removeEasing(4, "x")
 -- removes easing from list "x" of modifier 4
 ```
 ## easing function names [previews](http://easings.net/)
