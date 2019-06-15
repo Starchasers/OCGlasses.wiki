@@ -16,6 +16,13 @@ Check your Minecraft control settings for the OpenGlasses Hotkey to interact wit
 # Upgrades
 AR Glasses can be Upgraded on an Anvil.
 
+## Navigation (version 2.1+)
+  * OpenComputers Navigation Upgrade
+  * costs 20 Levels User XP
+  * allows absolute rendering around 0,0,0 instead of the terminal location
+  * allows to get the user position at the terminal `component.glasses.getUserPosition([String:playerName])`
+  * allows to get the block the player is looking at `component.glasses.getUserLookingAt([String:playerName])` (note: this requires Geolyzer upgrade, too)
+
 ## Nightvision
   * Potion of Nightvision
   * costs 20 Levels User XP
