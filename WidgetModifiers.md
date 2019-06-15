@@ -37,6 +37,26 @@ widget.addAutoTranslation(50, 50)
 -- moves widget to the center of the screen
 ```
 ### updateModifier
+version 2.1+
+```lua
+widget.modifiers()[index].set(1, 0, 0)
+-- updates the values of a modifier, r/g/b for color or x/y/z for translate/scale modifiers
+
+widget.modifiers()[index].set(10, 0, 0, 1)
+-- updates the values of a modifier, r/g/b/a for color or deg/x/y/z for rotate modifier
+```
+
+```lua
+widget.modifiers()[index].get()
+-- returns the current values of a modifier
+```
+
+```lua
+widget.modifiers()[index].type()
+-- returns the type of a modifier
+```
+
+version 2.0+ (old syntax is still supported by new versions)
 ```lua
 widget.updateModifier(index, 0, 1, 0)
 -- updates red/green/blue or x/y/z
