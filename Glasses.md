@@ -91,6 +91,7 @@ upgrade on Anvil with OpenComputers Battery Upgrade
 ## crafting receipe
 
 version 2.1.0+
+
 ![crafting receipe](https://i.imgur.com/ClLVtAV.png)
 * 2x OpenComputers Screen Tier 3
 * 1x OpenComputers APU Tier2
@@ -100,6 +101,7 @@ version 2.1.0+
 * 1x OpenComputers Memory (Tier3)
 
 version <= 2.0.6
+
 ![crafting receipe](https://i.imgur.com/rPJJ9K6.jpg)
 * 2x OpenComputers Screen Tier 3
 * 1x OpenComputers Graphics Card Tier 3
