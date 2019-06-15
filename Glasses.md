@@ -26,7 +26,7 @@ AR Glasses can be Upgraded on an Anvil.
 ## Nightvision
   * Potion of Nightvision
   * costs 20 Levels User XP
-  * increases glasses power usage by 1 FE/tick and drains additional 5FE/tick if nightvision is active
+  * increases glasses power usage by 1 FE/tick or 5FE/tick if nightvision is active
   * toggle through the modes `OFF/ON/AUTO` with the configurable Hotkey, default is `[N]`
 
 # Sensors
