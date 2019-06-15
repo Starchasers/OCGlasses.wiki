@@ -1,7 +1,7 @@
 ## [Introduction](Home)
 
-## [AR Glasses](Glasses)
-
+## Blocks / Items
+### [AR Glasses](Glasses)
 
 ### [Terminal](Terminal)
 ### [Terminal Card](Terminal_Card)
