@@ -5,11 +5,13 @@
 * handles up to 9 different widgets  (can be [upgraded](Glasses#widget-limit) up to 255)
 
 # usage
-link the glasses by rightclicking a Glasses Terminal with them.
+rightclicking a terminal block will link the glasses with it
 
-The glasses can be worn as baubles cosmetic or in the armor helmet slot.
+The glasses can be worn as baubles item or in the armor helmet slot.
 
 Check your Minecraft control settings for the OpenGlasses Hotkey to interact with the Overlay.
+
+`sneak` + `interact hotkey` will open the glasses gui where link requests can be accepted and hosts can be configured
 
 (Note: you should rebind the Overlay Hotkey or Optifine Zoom Hotkey if you use Optifine)
 
