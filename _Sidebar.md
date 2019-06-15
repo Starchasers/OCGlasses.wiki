@@ -3,8 +3,8 @@
 ## [AR Glasses](Glasses)
 
 
-## [Terminal](Terminal)
-## [Terminal Card](Terminal_Card)
+### [Terminal](Terminal)
+### [Terminal Card](Terminal_Card)
 * [Commands](Terminal_Commands)
 * [Events](Terminal_Events)
 
