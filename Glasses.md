@@ -82,7 +82,18 @@ upgrade on Anvil with OpenComputers Battery Upgrade
   * costs 34 Levels User XP
 
 ## crafting receipe
+
+version 2.1.0+
+![crafting receipe](https://i.imgur.com/ClLVtAV.png)
+* 2x OpenComputers Screen Tier 3
+* 1x OpenComputers APU Tier2
+* 1x OpenComputers Wireless Network Card (Tier2)
+* 1x OpenComputers Component Bus (Tier2)
+* 1x OpenComputers PCB
+* 1x OpenComputers Memory (Tier3)
+
+version <= 2.0.6
 ![crafting receipe](https://i.imgur.com/rPJJ9K6.jpg)
-* 2x OpenComputer Screen Tier 3
-* 1x OpenComputer Graphics Card Tier 3
-* 1x OpenComputer Wireless Network Card
+* 2x OpenComputers Screen Tier 3
+* 1x OpenComputers Graphics Card Tier 3
+* 1x OpenComputers Wireless Network Card
