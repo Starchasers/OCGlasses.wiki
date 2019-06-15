@@ -56,6 +56,19 @@ widget.modifiers()[index].type()
 -- returns the type of a modifier
 ```
 
+```lua
+-- create a cube
+widget = require("component").glasses.addCube3D()
+-- add black color to the cube
+myColorModifier = widget.addColor(0, 0, 0, 0)
+-- set the color modifier from before to green
+widget.modifiers()[myColorModifier].set(0, 1, 0)
+os.sleep(5)
+-- set the color modifier from before to red
+widget.modifiers()[myColorModifier].set(1, 0, 0)
+```
+
+
 version 2.0+ (old syntax is still supported by new versions)
 ```lua
 widget.updateModifier(index, 0, 1, 0)
