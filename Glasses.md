@@ -25,6 +25,11 @@ AR Glasses can be Upgraded on an Anvil.
   * allows to get the user position at the terminal `component.glasses.getUserPosition([String:playerName])`
   * allows to get the block the player is looking at `component.glasses.getUserLookingAt([String:playerName])` (note: this requires Geolyzer upgrade, too)
 
+## ThermalVision
+  * is available if geolyzer, nightvision and daylight sensor are installed on the glasses
+  * increases glass power usage by 10 FE/tick when activated
+  * toggle OFF/ON with the configurable Hotkey, default is `[B]`
+
 ## Nightvision
   * Potion of Nightvision
   * costs 20 Levels User XP
