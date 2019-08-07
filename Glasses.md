@@ -36,6 +36,12 @@ AR Glasses can be Upgraded on an Anvil.
   * increases glasses power usage by 1 FE/tick or 5FE/tick if nightvision is active
   * toggle through the modes `OFF/ON/AUTO` with the configurable Hotkey, default is `[N]`
 
+## OpenSecurity Protection Rendering (renders OpenSecurity protected Areas in the world)
+  * OpenSecurity NanoDNA
+  * costs 20 Levels User XP
+  * increases glasses power usage by 1 FE/tick (should increase that in a feature release :P)
+  * toggle `OFF/ON` with the configurable Hotkey, default is `[O]`
+
 # Sensors
 ## Tank Upgrade
 ### Weather
