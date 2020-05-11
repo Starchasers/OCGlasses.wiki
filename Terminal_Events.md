@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/8sqtAVG.png)
 
-Note: as of build 57 the player/blockposition is absolute when absolute rendering is enabled, otherwise it's relative to the glasses terminal/card-host
+_Note: as of build 57 the player/blockposition is absolute when absolute rendering is enabled, otherwise it's relative to the glasses terminal/card-host_
 
 ## Glasses Events
 * `EQUIPED_GLASSES`
