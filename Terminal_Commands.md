@@ -29,7 +29,7 @@ setRenderResolution(String:userName, Integer:width, Integer:height)
 ### additional methods for new versions
 version 2.1+
 ```lua
-getUserPostion([String:userName])
+getUserPosition([String:userName])
 -- returns the current user position relative to the terminal (requires a navigation upgrade on the glasses)
 
 setRenderPosition(String:type)
