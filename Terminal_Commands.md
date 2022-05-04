@@ -24,6 +24,15 @@ getConnectedPlayers()
 setRenderResolution(String:userName, Integer:width, Integer:height) 
 -- set custom overlay render resolution
 -- username can be empty to set the resolution for all active glasses
+
+widgets()
+-- get a table of all added widgets.
+-- Key of the table will be `widget<index, starts from 0>`, and the value of the table can be called, and has a `getType()` method.
+-- It sounds confusing, so here's an example of listing all widgets:
+-- 
+-- for _, value in pairs(require("component").glasses.widgets()) do
+--     widget = value() -- Get the widget itself (you can call methods like `getId`, `isVisible` etc.)
+--     type = widget.getType() -- Type name of the widget, a string.
 ```
 
 ### additional methods for new versions
