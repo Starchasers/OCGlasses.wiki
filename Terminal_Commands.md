@@ -2,7 +2,7 @@
 ```lua
 newUniqueKey()
 -- generates a new unique terminal key
--- all linked glasses have to be repaired after that
+-- all linked glasses have to be relinked after that
 
 removeAll()
 -- removes all widgets
