@@ -12,10 +12,14 @@ setItem(String:name, Integer:meta):boolean
 
 ### Examples
 ```lua
--- add widget which shows an Andesite block
-glasses = require("component").glasses
-widget = glasses.addItem2D()
-widget.setItem("minecraft:stone", 6)
+-- add widget which shows an iron sword
+glassesTerminal = require("component").glasses
+glassesTerminal.removeAll()
+
+Widget_ItemIcon = glassesTerminal.addItem2D()
+Widget_ItemIcon.setItem("minecraft:iron_sword", 0)
+Widget_ItemIcon.addTranslation(50, 50, 0) -- modifier #1 (translate the render position on the viewport)
+Widget_ItemIcon.addScale(40, 40, 40)      -- modifier #2 (scale the render matrix)
 ```
 
 ### methods
