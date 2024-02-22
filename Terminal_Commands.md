@@ -52,7 +52,7 @@ getRenderPosition():String:type
 setTerminalName(String:name)
 -- sets a name for the terminal (which is displayed in the glasses linking gui)
 
-setTerminalName():String:name
+getTerminalName():String:name
 -- returns the current terminal name
 
 getUserLookingAt([String:playerName])
