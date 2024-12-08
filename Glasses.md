@@ -42,6 +42,10 @@ AR Glasses can be Upgraded on an Anvil.
   * increases glasses power usage by 1 FE/tick (should increase that in a feature release :P)
   * toggle `OFF/ON` with the configurable Hotkey, default is `[O]`
 
+## Keyboard
+  * creates `KEYBOARD_INTERACT_OVERLAY` events for inputs when the stable overlay is active (separate hotkey [Default: `ALT`+`C`])
+
+
 # Sensors
 ## Tank Upgrade
 ### Weather
